@@ -1,0 +1,6 @@
+1005 Tuya regular 48000 20 10500
+1002 Sara regular 25000 12 6500
+1006 Ganbat senior 12000 8 4500
+1001 Bat_Erdene student 6000 3 2000
+1003 Dorj senior 1500 5 3000
+1004 Oyun student 0 0 0
